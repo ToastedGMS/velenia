@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Velenia — Velas e Sabonetes Artesanais | Belo Horizonte</title>
+		<meta
+			name="description"
+			content="Velas aromáticas em cera vegetal e sabonetes artesanais produzidos em pequenos lotes em Belo Horizonte."
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Space+Grotesk:wght@500;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./styles.css" />
+		<script defer src="../shared/catalog-data.js"></script>
+		<script defer src="./script.js"></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="header-inner">
+				<a class="hub-back" href="../index.html" aria-label="Voltar às versões">
+					← Versões
+				</a>
+
+				<a class="brand" href="#topo">
+					<span class="brand-name">VELENIA</span>
+				</a>
+
+				<button
+					class="menu-toggle"
+					type="button"
+					aria-expanded="false"
+					aria-controls="main-nav"
+				>
+					Menu
+				</button>
+
+				<nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+					<a href="#colecoes">Coleções</a>
+					<a href="#processo">Processo</a>
+					<a href="#contato">Contato</a>
+				</nav>
+			</div>
+		</header>
+
+		<main id="topo">
+			<section class="hero">
+				<div class="hero-copy">
+					<span class="eyebrow">Ateliê Botânico • Belo Horizonte</span>
+					<h1>Luz, aroma e calma feitos à mão.</h1>
+					<p class="hero-lead">
+						Velas em cera 100% vegetal e sabonetes curados a frio em pequenos
+						lotes. Formas marcantes, matérias-primas honestas e aromas pensados
+						para desacelerar a rotina.
+					</p>
+					<div class="hero-actions">
+						<a class="btn btn--primary" href="#colecoes">Explorar Coleção</a>
+						<a class="btn btn--secondary" href="#processo">Como Fazemos</a>
+					</div>
+					<dl class="hero-metrics">
+						<div>
+							<dt>Cera</dt>
+							<dd>100% Vegetal</dd>
+						</div>
+						<div>
+							<dt>Cura</dt>
+							<dd>30 Dias a Frio</dd>
+						</div>
+						<div>
+							<dt>Origem</dt>
+							<dd>Belo Horizonte</dd>
+						</div>
+					</dl>
+				</div>
+
+				<div class="hero-visual">
+					<!-- Substituir o bloco abaixo por <img src="./assets/hero-velenia.jpg" alt="Vela e sabonete artesanal Velenia"> -->
+					<div
+						class="media-placeholder media-placeholder--hero"
+						role="img"
+						aria-label="Composição geométrica representando vela e sabonete artesanal da Velenia"
+					>
+						<div class="placeholder-frame">
+							<div class="hero-art-sun"></div>
+							<div class="hero-art-vessel">
+								<span class="vessel-label">VELENIA</span>
+							</div>
+							<div class="hero-art-flame"></div>
+							<div class="hero-art-soap"></div>
+						</div>
+						<span class="photo-slot-tag">Foto Principal 4:5</span>
+					</div>
+				</div>
+			</section>
+
+			<div class="ticker" aria-hidden="true">
+				<div class="ticker-track">
+					<span>VELAS EM CERA VEGETAL</span>
+					<span>•</span>
+					<span>SABONETES DE CURA LENTA</span>
+					<span>•</span>
+					<span>FEITO À MÃO EM BELO HORIZONTE</span>
+					<span>•</span>
+					<span>PEQUENOS LOTES</span>
+					<span>•</span>
+					<span>VELAS EM CERA VEGETAL</span>
+					<span>•</span>
+					<span>SABONETES DE CURA LENTA</span>
+					<span>•</span>
+					<span>FEITO À MÃO EM BELO HORIZONTE</span>
+					<span>•</span>
+					<span>PEQUENOS LOTES</span>
+					<span>•</span>
+				</div>
+			</div>
+
+			<section id="colecoes" class="section collections">
+				<div class="section-head">
+					<div>
+						<span class="eyebrow eyebrow--forest">Lote 01 • Prévia</span>
+						<h2>Coleções em Destaque</h2>
+					</div>
+
+					<div
+						class="filter-bar"
+						role="group"
+						aria-label="Filtrar produtos por categoria"
+					>
+						<button
+							class="filter-btn is-active"
+							type="button"
+							data-filter="todos"
+							aria-pressed="true"
+						>
+							Todos
+						</button>
+						<button
+							class="filter-btn"
+							type="button"
+							data-filter="velas"
+							aria-pressed="false"
+						>
+							Velas
+						</button>
+						<button
+							class="filter-btn"
+							type="button"
+							data-filter="sabonetes"
+							aria-pressed="false"
+						>
+							Sabonetes
+						</button>
+						<button
+							class="filter-btn"
+							type="button"
+							data-filter="kits"
+							aria-pressed="false"
+						>
+							Kits
+						</button>
+					</div>
+				</div>
+
+				<div id="catalog-grid" class="catalog-grid" aria-live="polite"></div>
+			</section>
+
+			<section id="processo" class="section pillars">
+				<div class="section-head">
+					<div>
+						<span class="eyebrow">Ateliê Velenia</span>
+						<h2>Por que artesanal faz diferença</h2>
+					</div>
+					<p class="section-note">
+						Cada lote nasce sem pressa, priorizando queima limpa, espuma macia e
+						identidade olfativa marcante.
+					</p>
+				</div>
+
+				<div class="pillars-grid">
+					<article class="pillar-card pillar-card--forest">
+						<span class="pillar-num">01</span>
+						<h3>Cera Vegetal &amp; Queima Limpa</h3>
+						<p>
+							Mistura de ceras de coco, arroz e palma livre de parafina, com
+							pavio de algodão cru para preservar o aroma sem fuligem escura.
+						</p>
+					</article>
+
+					<article class="pillar-card pillar-card--terracotta">
+						<span class="pillar-num">02</span>
+						<h3>Sabonetes de Cura Lenta</h3>
+						<p>
+							Produzidos pelo método a frio com manteigas vegetais e argilas
+							minerais, descansando 30 dias até atingir pH suave e barra firme.
+						</p>
+					</article>
+
+					<article class="pillar-card pillar-card--cream">
+						<span class="pillar-num">03</span>
+						<h3>Raiz em Belo Horizonte</h3>
+						<p>
+							Lotes numerados criados em BH, com embalagens reutilizáveis e
+							curadoria sensorial pronta para casa ou presentes sob encomenda.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="contato" class="section contact-banner">
+				<div class="contact-copy">
+					<span class="eyebrow eyebrow--light"
+						>Primeiros Lotes &amp; Encomendas</span
+					>
+					<h2>Quer reservar peças do próximo lote ou montar kits?</h2>
+					<p>
+						Esta página é o ponto de partida da Velenia. Quando a loja ou o
+						catálogo completo estiverem no ar, estes botões podem apontar direto
+						para o WhatsApp e Instagram da marca.
+					</p>
+				</div>
+				<div class="contact-actions">
+					<a
+						class="btn btn--accent"
+						href="#contato"
+						data-placeholder-link="whatsapp"
+					>
+						Conversar no WhatsApp (Em breve)
+					</a>
+					<a
+						class="btn btn--outline-light"
+						href="#contato"
+						data-placeholder-link="instagram"
+					>
+						@(Instagram)
+					</a>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<div>
+					<strong class="footer-brand">VELENIA</strong>
+					<p>Velas e sabonetes artesanais • Belo Horizonte, MG</p>
+				</div>
+				<div class="footer-links">
+					<a href="../index.html">Comparar versões</a>
+					<a href="../v2/index.html">Ver Versão 02 (Noir Âmbar)</a>
+				</div>
+			</div>
+		</footer>
+
+		<dialog id="scent-modal" class="scent-modal" aria-labelledby="modal-title">
+			<div class="modal-surface">
+				<div class="modal-header">
+					<span id="modal-category" class="modal-badge"></span>
+					<button
+						id="modal-close"
+						class="modal-close"
+						type="button"
+						aria-label="Fechar detalhes"
+					>
+						Fechar ✕
+					</button>
+				</div>
+
+				<h3 id="modal-title"></h3>
+				<p id="modal-weight" class="modal-meta"></p>
+				<p id="modal-summary" class="modal-summary"></p>
+
+				<div class="pyramid-box">
+					<h4>Pirâmide Olfativa</h4>
+					<dl class="pyramid-list">
+						<div>
+							<dt>Notas de Topo</dt>
+							<dd id="modal-topo"></dd>
+						</div>
+						<div>
+							<dt>Notas de Corpo</dt>
+							<dd id="modal-coracao"></dd>
+						</div>
+						<div>
+							<dt>Notas de Fundo</dt>
+							<dd id="modal-base"></dd>
+						</div>
+					</dl>
+				</div>
+
+				<div class="modal-specs">
+					<div>
+						<span class="spec-label">Intensidade do aroma</span>
+						<div id="modal-intensity" class="intensity-dots"></div>
+					</div>
+					<div>
+						<span class="spec-label">Composição</span>
+						<p id="modal-composition" class="spec-text"></p>
+					</div>
+				</div>
+			</div>
+		</dialog>
+	</body>
+</html>

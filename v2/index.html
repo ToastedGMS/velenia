@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Velenia — Noir Âmbar | Velas e Sabonetes Artesanais BH</title>
+		<meta
+			name="description"
+			content="Velas aromáticas em cera vegetal e sabonetes artesanais produzidos em Belo Horizonte. Calor, resina e presença na meia-luz."
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;700;800&family=Syne:wght@700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./styles.css" />
+		<script defer src="../shared/catalog-data.js"></script>
+		<script defer src="./script.js"></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="header-grid">
+				<a class="hub-back" href="../index.html">← Versões</a>
+
+				<a class="brand" href="#topo">
+					<span class="brand-mark">VELENIA</span>
+				</a>
+
+				<button
+					class="menu-toggle"
+					type="button"
+					aria-expanded="false"
+					aria-controls="noir-nav"
+				>
+					Menu
+				</button>
+
+				<nav id="noir-nav" class="main-nav" aria-label="Navegação principal">
+					<a href="#catalogo">Catálogo</a>
+					<a href="#processo">Processo</a>
+					<a href="#contato">Contato</a>
+				</nav>
+			</div>
+		</header>
+
+		<main id="topo" class="page-shell">
+			<section class="hero-grid">
+				<div class="hero-main">
+					<div class="mono-tag">ATELIÊ VELENIA • BELO HORIZONTE • LOTE 01</div>
+					<h1>Calor, resina e presença na meia-luz.</h1>
+					<p class="hero-lead">
+						Velas autorais em cera vegetal e sabonetes botânicos de cura lenta.
+						Feitos manualmente em pequenos lotes para transformar o clima do seu
+						espaço.
+					</p>
+					<div class="hero-actions">
+						<a class="btn btn--amber" href="#catalogo">Explorar Lote 01</a>
+						<a class="btn btn--ghost" href="#processo">Ver Processo</a>
+					</div>
+				</div>
+
+				<aside class="hero-frame">
+					<!-- Substituir o bloco abaixo por <img src="./assets/hero-noir.jpg" alt="Vela acesa Velenia"> -->
+					<div
+						class="noir-placeholder"
+						role="img"
+						aria-label="Composição geométrica noturna representando vela acesa Velenia"
+					>
+						<div class="ambient-glow"></div>
+						<div class="monolith-candle">
+							<div class="monolith-wax"></div>
+							<div class="monolith-label">VELENIA<br />LOTE 01</div>
+						</div>
+						<div class="monolith-flame"></div>
+						<span class="slot-caption">Espaço Foto 4:5 — Hero</span>
+					</div>
+
+					<div class="hero-specs">
+						<div>
+							<span>QUEIMA LIMPA</span>
+							<strong>Cera 100% Vegetal</strong>
+						</div>
+						<div>
+							<span>CURA A FRIO</span>
+							<strong>30 Dias no Ateliê</strong>
+						</div>
+					</div>
+				</aside>
+			</section>
+
+			<section id="catalogo" class="catalog-section">
+				<div class="section-bar">
+					<div>
+						<span class="mono-tag mono-tag--amber">CATÁLOGO INICIAL</span>
+						<h2>Aromas &amp; Texturas — Lote 01</h2>
+					</div>
+
+					<div
+						class="filter-group"
+						role="group"
+						aria-label="Filtrar itens do catálogo"
+					>
+						<button
+							class="filter-btn is-active"
+							type="button"
+							data-filter="todos"
+							aria-pressed="true"
+						>
+							Todos
+						</button>
+						<button
+							class="filter-btn"
+							type="button"
+							data-filter="velas"
+							aria-pressed="false"
+						>
+							Velas
+						</button>
+						<button
+							class="filter-btn"
+							type="button"
+							data-filter="sabonetes"
+							aria-pressed="false"
+						>
+							Sabonetes
+						</button>
+						<button
+							class="filter-btn"
+							type="button"
+							data-filter="kits"
+							aria-pressed="false"
+						>
+							Kits
+						</button>
+					</div>
+				</div>
+
+				<div class="catalog-split">
+					<div
+						id="noir-catalog-list"
+						class="catalog-list"
+						aria-label="Lista de produtos"
+					></div>
+
+					<aside
+						id="scent-inspector"
+						class="inspector-panel"
+						aria-live="polite"
+						aria-label="Perfil olfativo selecionado"
+					>
+						<div class="inspector-top">
+							<span id="ins-code" class="mono-tag mono-tag--amber"></span>
+							<span id="ins-category" class="ins-category"></span>
+						</div>
+
+						<div id="ins-art" class="ins-art" aria-hidden="true">
+							<div class="ins-glow"></div>
+							<div class="ins-shape"></div>
+							<span id="ins-photo-hint" class="slot-caption"></span>
+						</div>
+
+						<h3 id="ins-title"></h3>
+						<p id="ins-weight" class="ins-weight"></p>
+						<p id="ins-summary" class="ins-summary"></p>
+
+						<div class="pyramid-grid">
+							<div class="pyramid-row">
+								<span>SAÍDA</span>
+								<strong id="ins-topo"></strong>
+							</div>
+							<div class="pyramid-row">
+								<span>CORPO</span>
+								<strong id="ins-coracao"></strong>
+							</div>
+							<div class="pyramid-row">
+								<span>FUNDO</span>
+								<strong id="ins-base"></strong>
+							</div>
+						</div>
+
+						<div class="ins-footer-specs">
+							<div>
+								<span class="spec-key">INTENSIDADE</span>
+								<div id="ins-intensity" class="intensity-bars"></div>
+							</div>
+							<div>
+								<span class="spec-key">COMPOSIÇÃO</span>
+								<p id="ins-composition" class="spec-val"></p>
+							</div>
+						</div>
+					</aside>
+				</div>
+			</section>
+
+			<section id="processo" class="process-section">
+				<div class="section-bar">
+					<div>
+						<span class="mono-tag">MÉTODO ARTESANAL</span>
+						<h2>Construído sem pressa em Belo Horizonte</h2>
+					</div>
+				</div>
+
+				<div class="process-grid">
+					<article class="process-cell">
+						<span class="cell-num">01 // FORMULAÇÃO</span>
+						<h3>Ceras vegetais selecionadas</h3>
+						<p>
+							Blend equilibrado de coco, arroz e palma para excelente projeção
+							olfativa, sem parafina e com pavio de algodão cru.
+						</p>
+					</article>
+
+					<article class="process-cell">
+						<span class="cell-num">02 // SAPONIFICAÇÃO</span>
+						<h3>Sabonetes curados a frio</h3>
+						<p>
+							Barras cortadas manualmente com argilas minerais e manteigas
+							puras, maturando por 30 dias para espuma cremosa.
+						</p>
+					</article>
+
+					<article class="process-cell process-cell--highlight">
+						<span class="cell-num">03 // PRODUÇÃO LOCAL</span>
+						<h3>Pequenos lotes em BH</h3>
+						<p>
+							Cada tiragem é numerada, envasada à mão em Belo Horizonte e
+							pensada para presentear ou marcar rituais em casa.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="contato" class="contact-strip">
+				<div class="contact-copy">
+					<span class="mono-tag mono-tag--dark"
+						>ENCOMENDAS &amp; NOVIDADES</span
+					>
+					<h2>Quer garantir o primeiro lote ou personalizar kits?</h2>
+					<p>
+						Protótipo inicial preparado para conectar WhatsApp, Instagram ou uma
+						futura loja online assim que a Velenia abrir as vendas.
+					</p>
+				</div>
+				<div class="contact-buttons">
+					<a class="btn btn--dark" href="#contato"> WhatsApp (Em breve) </a>
+					<a class="btn btn--outline-dark" href="#contato"> @(Instagram) </a>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<span>VELENIA • BELO HORIZONTE, MG</span>
+				<div class="footer-links">
+					<a href="../index.html">Comparar versões</a>
+					<a href="../v1/index.html">Ver Versão 01 (Botânica Editorial)</a>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
